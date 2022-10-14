@@ -2,12 +2,13 @@
 - [인증 인가 구조](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EC%9D%B8%EC%A6%9D-%EC%9D%B8%EA%B0%80-%EA%B5%AC%EC%A1%B0)
 - [JPA auditing을 이용하여 생성시간, 수정시간 자동으로 관리하기](https://github.com/woowacourse-teams/2022-review-duck/wiki/JPA-auditing%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-%EC%83%9D%EC%84%B1%EC%8B%9C%EA%B0%84,-%EC%88%98%EC%A0%95%EC%8B%9C%EA%B0%84-%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
 - [로그를 날짜별로 관리하기](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EB%A1%9C%EA%B7%B8%EB%A5%BC-%EB%82%A0%EC%A7%9C%EB%B3%84%EB%A1%9C-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
+- [fetch join과 Paganatioin을 함께 사용하면?](https://github.com/woowacourse-teams/2022-review-duck/wiki/fetch-join%EA%B3%BC-Paganatioin%EC%9D%84-%ED%95%A8%EA%BB%98-%EC%82%AC%EC%9A%A9%ED%95%98%EB%A9%B4%3F)
+
 - [HTTPS 적용하기](https://github.com/woowacourse-teams/2022-review-duck/wiki/HTTPS-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 ## 인프라
 - [CI CD](https://github.com/woowacourse-teams/2022-review-duck/wiki/CI-CD)
 - [모니터링](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81)
 - [무중단배포](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC)
-- [fetch join과 Paganatioin을 함께 사용하면?](https://github.com/woowacourse-teams/2022-review-duck/wiki/fetch-join%EA%B3%BC-Paganatioin%EC%9D%84-%ED%95%A8%EA%BB%98-%EC%82%AC%EC%9A%A9%ED%95%98%EB%A9%B4%3F)
 
 ## 성능 개선
 - [부하 테스트 툴 결정 과정](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%88%B4-%EA%B2%B0%EC%A0%95-%EA%B3%BC%EC%A0%95)
