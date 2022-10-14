@@ -1,9 +1,12 @@
-# 인프라
-- ### [MySQL 적용](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC---MySQL-%EC%84%A4%EC%A0%95-%EA%B3%BC%EC%A0%95)
+## 구현
+- [인증 인가 구조](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EC%9D%B8%EC%A6%9D-%EC%9D%B8%EA%B0%80-%EA%B5%AC%EC%A1%B0)
+
+## 인프라
+- [MySQL 적용](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC---MySQL-%EC%84%A4%EC%A0%95-%EA%B3%BC%EC%A0%95)
 - [CI CD](https://github.com/woowacourse-teams/2022-review-duck/wiki/CI-CD)
+- [모니터링](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81)
 
-
-# 성능 개선
+## 성능 개선
 - [부하 테스트 툴 결정 과정](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%88%B4-%EA%B2%B0%EC%A0%95-%EA%B3%BC%EC%A0%95)
 - [Database 인덱스](https://github.com/woowacourse-teams/2022-review-duck/wiki/Database-%EC%9D%B8%EB%8D%B1%EC%8A%A4)
 - [Thread 설정 값 변경](https://github.com/woowacourse-teams/2022-review-duck/wiki/Thread-%EC%84%A4%EC%A0%95-%EA%B0%92-%EB%B3%80%EA%B2%BD)
