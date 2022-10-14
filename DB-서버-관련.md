@@ -159,3 +159,38 @@
         - There might be a performance disadvantage, with some queries using statement-based replication (INSERT based on SELECT) → 특정 조건의 경우 master, slave에서 중복으로 실행되면 비효율적인 쿼리가 존재한다.
         - Statement-based replication is slower due to SQL optimizing and execution → 쿼리를 직접 실행하므로 SQL 최적화와 실행 과정을 수반하기 때문에 속도가 느리다.
 - Synchronous vs Asynchronous
+    
+    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6dd56128-6c59-4627-a27d-c2fbbaa6bfe5/Untitled.png)
+    
+    ### Synchronous
+    
+    MySQL에서는 NDB Cluster engine 환경에서만 Synchronous 방식의 replication을 지원한다.
+    
+    ### Asynchronous
+    
+    master에서의 transaction은 독립적으로 적용. master에서 dump thread가 변경된 정보를 담은 binlog를 slave로 전송. slave의 IO thread에서 이를 받아 master에 transaction 요청.
+    
+    slave의 IO thead에는 relay log가 존재한다. relay log는 queue의 일종으로 수행할 요청들을 담아 순차적으로 적용한다. 
+    
+    기본적으로 MySQL에서 적용된 Replication 설정이다.
+    
+    ### Semisynchronous
+    
+    asynchronous와 유사하나 master가 slave의 relay log에 binlog가 등록되었음을 확인(ACK)한 경우 transaction을 완료한다(모든 slave의 ack을 기다리지는 않고 필요한 개수(설정 가능)의 ack를 받으면 transaction을 종료한다). 
+    
+    MySQL에서는 After sync 방식과 After Commit 방식이 있다. 
+    
+    - After sync(default)
+        
+        slave의 ack을 받은 이후 master의 transaction을 commit한다. 
+        
+        slave의 ack를 받지 않으면 master도 commit하지 않기 때문에 데이터의 정합성 문제 상대적으로 After Commit에 비해 발생할 가능성이 작다.
+        
+    - After Commit
+        
+        slave의 ack과 상관 없이 일단 master의 transaction을 commit한다. 
+        
+        - 발생 가능 문제
+            - slave와 통신에서 문제가 발생하여 ack를 보내지 않아도 master는 commit되어 데이터가 수정되기 때문에 데이터의 정합성 문제가 발생할 수 있다.
+    
+    즉, **수행할 transaction에 관한 정보가 하나 이상의 slave로 정확히 전송되었음을 보장**한다. 하지만 **실제 동작이 정상적으로 완료되었는지 까지는 보장하지 않는다**. slave의 ack을 대기하다가 설정된 **timeout이 발생할 경우 Master DB는 계속 asynchronous로 동작**한다.
