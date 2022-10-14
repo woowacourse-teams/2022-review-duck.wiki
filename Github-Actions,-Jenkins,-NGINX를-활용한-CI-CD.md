@@ -1,6 +1,4 @@
-## **Docker +  Jenkins + nginx**
-
-→ 왜 이렇게 골랐어? 는 각자 더 공부해볼 것!
+## 기술 선택을 위한 고민 과정
 
 ### **Docker의 장단점**
 
@@ -13,17 +11,14 @@
     - 초기 학습 비용이 든다.
     - Linux에서만 실행 가능하여 다른 환경에서는 VM 위에서 동작한다.
 
-### **Github Action의 장단점**
+### **Github Actions의 장단점**
 
 - 장점👍
-    - repo와 CI/CD 툴을 함께 관리해서 쉽다.
-    - [https://wookiist.dev/155](https://wookiist.dev/155)
+    - repository와 CI/CD 툴을 함께 관리해서 쉽다.
     - public repository는 무료다.
 - 단점👎
     - EC2의 보안 관련 설정이 제한되어 있는 경우 사용하기 어렵다.
-        - EC2에 접근할 권한이 있는 IAM이 필요하다.
-            - 우리에겐 새로운 IAM을 발급할 권한이 없었다.
-            - 그래서 Jenkins를 쓰게 되었다.
+        - EC2에 접근할 권한이 있는 IAM이 필요하다. 그리고 우리에겐 새로운 IAM을 발급할 권한이 없다.
     - 최신 기술이므로 안정성에 의문이 있으며 레퍼런스가 부족하다.
     - private repository는 유료다 😭.
 
@@ -39,23 +34,24 @@
     - 별도의 빌드용 서버가 필요하다.
     - 학습 비용이 크다.
 
+### 최종 선택
+- Github Actions을 이용한 CI
+    - develop, main 브랜치에 push, pull request 등 변경이 가해지는 경우 자동으로 테스트를 실행한다.
+- Github Actions와 Jenkins를 이용한 CD
+    - develop, main 브랜치에 push, merge되는 경우 Github Actions가 이를 감지하여 jenkins에게 알린다.
+    - Jenkins는 코드를 clone받아 테스트, 빌드 등을 진행한다.
+    - 문제가 없는 경우 빌드된 jar 파일을 scp를 통해 전송하고, 배포 script를 실행시킨다.
+
 ### Jenkins 적용 과정
 
-- monorepo 이었기 때문에, 추가적인 경로 설정이 필요했다. (`backend/reviewduck`)
-- 처음에는 `Publish Over SSH` 플러그인을 사용 → 해당 플러그인이 보안 이슈로 22년 초에 지원이 종료되었음을 확인([[관련 링크](https://hye0-log.tistory.com/44)](https://hye0-log.tistory.com/44))
-- Pipeline 방식을 통해 설정하기로 변경 → Freestyle 방식의 한계
+- 처음에는 `Publish Over SSH` 플러그인을 사용
+    - 해당 플러그인이 보안 이슈로 22년 초에 지원이 종료되었음을 확인
+    - [[관련 링크](https://hye0-log.tistory.com/44)](https://hye0-log.tistory.com/44)
+- Pipeline 방식을 통해 설정하기로 변경
 - `SSH Agent` 플러그인을 사용해서 배포 서버와 ssh 통신
-- 웬만하면 다 절대경로로 지정하자
-- Github Webhook을 통해 특정 브랜치에 푸시되면 트리거 발동 → 젠킨스 서버에서 해당 레포를 클론 → 빌드 → 젠킨스 서버에서 배포 서버로 실행 파일 전송 → 미리 작성해놓은 배포 서버의 스크립트 파일 실행
-- 배포 서버의 스크립트 파일 : 작동 중인 프로세스가 있다면 종료, jar 파일에 실행 권한 부여, jar 파일을 백그라운드 실행, 로그 텍스트 출력
-
-- 젠킨스 설정
-    - Github project - url : [https://github.com/woowacourse-teams/2022-review-duck/](https://github.com/woowacourse-teams/2022-review-duck/)
-    - pipeline speed/durability override : Performance-optimized
-    - 오래된 빌드 삭제 - LogRotation, 1일 1개
-    - Github hook trigger
-- 젠킨스 파이프라인 스크립트
-    
+- 상대경로로하니 적용되지 않는 경우도 있었다... 웬만하면 다 절대경로로 지정하자
+- monorepo 이었기 때문에, 추가적인 경로 설정이 필요했다. (`backend/reviewduck`)
+- jenkins 스크립트
     ```bash
     pipeline {
         agent any
@@ -130,53 +126,6 @@
         }
     }
     ```
-    
-
-- 어드민 배포 스크립트
-    
-    ```bash
-    pipeline {
-        agent any
-        tools {
-            nodejs "ReviewDuckFront"
-        }
-        
-        stages {
-            stage('github clone') {
-                steps{
-                   git branch: 'main', 
-                   credentialsId: 'review-duck-credential', 
-                   url: 'https://github.com/woowacourse-teams/2022-review-duck'
-                }
-            }
-            
-            stage('admin build'){
-                steps{
-                    dir('backend/reviewduck/admin_react/react-admin-dashboard'){
-                        sh '''
-                        npm install
-                        CI=false GENERATE_SOURCEMAP=false npm run build
-                        rm -rf node_modules
-                        '''
-                    }
-                }
-            }
-            
-            stage('Admin Deploy'){
-                steps{
-                    dir('backend/reviewduck/admin_react/react-admin-dashboard'){
-                        sshagent(credentials : ['develop']) {
-                            sh 'ssh -o StrictHostKeyChecking=no ubuntu@{ip 주소} uptime'
-                            sh 'ssh -v ubuntu@{ip 주소}'
-                            sh 'scp -r build/* ubuntu@{ip 주소}:/home/ubuntu/deploy/admin'
-                        }
-                    }
-                }
-            }
-        }
-    }
-    ```
-    
 
 - 배포 스크립트
     
@@ -198,10 +147,6 @@
     
     echo "chmod +x jar 변경"
     chmod +x /home/ubuntu/deploy/reviewduck-0.0.1-SNAPSHOT.jar
-    
-    echo "환경변수 설정"
-    export loggingLevel=DEBUG
-
    
     echo "서버 실행"
     nohup java -jar /home/ubuntu/deploy/reviewduck-0.0.1-SNAPSHOT.jar 1> /dev/null 2>&1  &
@@ -209,12 +154,7 @@
     #echo "shell script 종료"
     #exit
     ```
-    
-
-- 젠킨스 메모리가 부족해!
-    - docker 상에서 설정이 여러번 바뀌면서 에러가 발생된 것으로 보임.
-    
-    ⇒ 해당 문제를 해결하기 위해서
+   
 
 
 
