@@ -9,6 +9,7 @@
 - [CI CD](https://github.com/woowacourse-teams/2022-review-duck/wiki/CI-CD)
 - [모니터링](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81)
 - [무중단배포](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC)
+- [방화벽 설정하기](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EB%B0%A9%ED%99%94%EB%B2%BD-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
 
 ## 성능 개선
 - [부하 테스트 툴 결정 과정](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%88%B4-%EA%B2%B0%EC%A0%95-%EA%B3%BC%EC%A0%95)
