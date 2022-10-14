@@ -1,4 +1,4 @@
-# 회고덕의 Wiki에 방문하신 것을 환영합니다~!
+# 회고덕의 Wiki 방문하신 것을 환영합니다~!
 
 ## 구현
 - [인증 인가 구조](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EC%9D%B8%EC%A6%9D-%EC%9D%B8%EA%B0%80-%EA%B5%AC%EC%A1%B0)
