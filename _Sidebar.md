@@ -3,7 +3,6 @@
 - [JPA auditing을 이용하여 생성시간, 수정시간 자동으로 관리하기](https://github.com/woowacourse-teams/2022-review-duck/wiki/JPA-auditing%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-%EC%83%9D%EC%84%B1%EC%8B%9C%EA%B0%84,-%EC%88%98%EC%A0%95%EC%8B%9C%EA%B0%84-%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
 
 ## 인프라
-- [MySQL 적용](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC---MySQL-%EC%84%A4%EC%A0%95-%EA%B3%BC%EC%A0%95)
 - [CI CD](https://github.com/woowacourse-teams/2022-review-duck/wiki/CI-CD)
 - [모니터링](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81)
 
