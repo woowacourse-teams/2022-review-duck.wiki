@@ -1,5 +1,6 @@
 # 회고덕 Wiki에 방문하신 것을 환영합니다~!
 
+## 백엔드
 ## 구현
 - [인증 인가 구조](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EC%9D%B8%EC%A6%9D-%EC%9D%B8%EA%B0%80-%EA%B5%AC%EC%A1%B0)
 - [JPA auditing을 이용하여 생성시간, 수정시간 자동으로 관리하기](https://github.com/woowacourse-teams/2022-review-duck/wiki/JPA-auditing%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-%EC%83%9D%EC%84%B1%EC%8B%9C%EA%B0%84,-%EC%88%98%EC%A0%95%EC%8B%9C%EA%B0%84-%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
@@ -19,4 +20,6 @@
 - [Database 인덱스](https://github.com/woowacourse-teams/2022-review-duck/wiki/Database-%EC%9D%B8%EB%8D%B1%EC%8A%A4)
 - [Thread 설정 값 변경](https://github.com/woowacourse-teams/2022-review-duck/wiki/Thread-%EC%84%A4%EC%A0%95-%EA%B0%92-%EB%B3%80%EA%B2%BD)
 - [스프링 캐시](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EC%8A%A4%ED%94%84%EB%A7%81-%EC%BA%90%EC%8B%9C)
+
+## 프론트엔드
 
