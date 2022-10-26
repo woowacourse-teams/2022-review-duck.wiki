@@ -22,4 +22,4 @@
 - [스프링 캐시](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EC%8A%A4%ED%94%84%EB%A7%81-%EC%BA%90%EC%8B%9C)
 
 ## 프론트엔드
-- [hello](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EC%A2%8B%EC%9D%80-%EC%9C%A0%EC%A7%80%EB%B3%B4%EC%88%98%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4-%EB%A1%9C%EC%A7%81-%EB%B6%84%EB%A6%AC-%EC%A0%84%EB%9E%B5)
+- [좋은 유지보수를 위한 비즈니스 로직 분리 전략](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EC%A2%8B%EC%9D%80-%EC%9C%A0%EC%A7%80%EB%B3%B4%EC%88%98%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4-%EB%A1%9C%EC%A7%81-%EB%B6%84%EB%A6%AC-%EC%A0%84%EB%9E%B5)
