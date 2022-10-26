@@ -46,7 +46,7 @@
 
 - 처음에는 `Publish Over SSH` 플러그인을 사용
     - 해당 플러그인이 보안 이슈로 22년 초에 지원이 종료되었음을 확인
-    - [[관련 링크](https://hye0-log.tistory.com/44)](https://hye0-log.tistory.com/44)
+    - [관련 링크](https://hye0-log.tistory.com/44)](https://hye0-log.tistory.com/44)
 - Pipeline 방식을 통해 설정하기로 변경
 - `SSH Agent` 플러그인을 사용해서 배포 서버와 ssh 통신
 - 상대경로로하니 적용되지 않는 경우도 있었다... 웬만하면 다 절대경로로 지정하자
