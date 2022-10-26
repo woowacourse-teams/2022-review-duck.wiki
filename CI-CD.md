@@ -39,8 +39,8 @@
     - develop, main 브랜치에 push, pull request 등 변경이 가해지는 경우 자동으로 테스트를 실행한다.
 - Github Actions와 Jenkins를 이용한 CD
     - develop, main 브랜치에 push, merge되는 경우 Github Actions가 이를 감지하여 jenkins에게 알린다.
-    - Jenkins는 코드를 clone받아 테스트, 빌드 등을 진행한다.
-    - 문제가 없는 경우 빌드된 jar 파일을 scp를 통해 전송하고, 배포 script를 실행시킨다.
+    - Jenkins는 코드를 clone받아 빌드를 진행한다.
+    - 빌드된 jar 파일을 scp를 통해 전송하고, 배포 script를 실행시킨다.
 
 ## Jenkins 적용
 
