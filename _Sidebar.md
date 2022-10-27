@@ -5,9 +5,12 @@
 - [fetch join과 Paginatioin을 함께 사용하면?](https://github.com/woowacourse-teams/2022-review-duck/wiki/fetch-join%EA%B3%BC-Paginatioin%EC%9D%84-%ED%95%A8%EA%BB%98-%EC%82%AC%EC%9A%A9%ED%95%98%EB%A9%B4%3F)
 - [HTTPS 적용하기](https://github.com/woowacourse-teams/2022-review-duck/wiki/HTTPS-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 
+## 데이터베이스
+- [flyway를 이용한 DB 형상관리](https://github.com/woowacourse-teams/2022-review-duck/wiki/DB-%ED%98%95%EC%83%81%EA%B4%80%EB%A6%AC)
+- [Replication](https://github.com/woowacourse-teams/2022-review-duck/wiki/Replication)
+
 ## 인프라
 - [CI CD](https://github.com/woowacourse-teams/2022-review-duck/wiki/CI-CD)
-- [DB 형상관리](https://github.com/woowacourse-teams/2022-review-duck/wiki/DB-%ED%98%95%EC%83%81%EA%B4%80%EB%A6%AC)
 - [모니터링](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81)
 - [무중단배포](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC)
 - [방화벽 설정하기](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EB%B0%A9%ED%99%94%EB%B2%BD-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
