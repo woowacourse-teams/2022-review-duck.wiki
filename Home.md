@@ -8,6 +8,7 @@
 - [로그를 날짜별로 관리하기](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EB%A1%9C%EA%B7%B8%EB%A5%BC-%EB%82%A0%EC%A7%9C%EB%B3%84%EB%A1%9C-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
 - [fetch join과 Paginatioin을 함께 사용하면?](https://github.com/woowacourse-teams/2022-review-duck/wiki/fetch-join%EA%B3%BC-Paginatioin%EC%9D%84-%ED%95%A8%EA%BB%98-%EC%82%AC%EC%9A%A9%ED%95%98%EB%A9%B4%3F)
 - [HTTPS 적용하기](https://github.com/woowacourse-teams/2022-review-duck/wiki/HTTPS-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
+- [회고덕의 테스트코드 작성 전략](https://github.com/woowacourse-teams/2022-review-duck/wiki/%ED%9A%8C%EA%B3%A0%EB%8D%95%EC%9D%98-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1-%EC%A0%84%EB%9E%B5)
 
 ### 데이터베이스
 - [flyway를 이용한 DB 형상관리](https://github.com/woowacourse-teams/2022-review-duck/wiki/DB-%ED%98%95%EC%83%81%EA%B4%80%EB%A6%AC)
