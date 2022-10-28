@@ -12,7 +12,8 @@
 
 ### 데이터베이스
 - [flyway를 이용한 DB 형상관리](https://github.com/woowacourse-teams/2022-review-duck/wiki/DB-%ED%98%95%EC%83%81%EA%B4%80%EB%A6%AC)
-- [Replication](https://github.com/woowacourse-teams/2022-review-duck/wiki/Replication)
+- [Database Replication(Application)](https://github.com/woowacourse-teams/2022-review-duck/wiki/Replication)
+- [Database Replication(DBMS)](https://github.com/woowacourse-teams/2022-review-duck/wiki/DB-Replication)
 - [검색속도 향상을 위한 MySQL fulltext index와 match ~ against](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EA%B2%80%EC%83%89%EC%86%8D%EB%8F%84-%ED%96%A5%EC%83%81%EC%9D%84-%EC%9C%84%ED%95%9C-MySQL-fulltext-index%EC%99%80-match-~-against)
 - [DB 백업](https://github.com/woowacourse-teams/2022-review-duck/wiki/Database-%EB%B0%B1%EC%97%85)
 
@@ -30,7 +31,6 @@
 - [Database 인덱스](https://github.com/woowacourse-teams/2022-review-duck/wiki/Database-%EC%9D%B8%EB%8D%B1%EC%8A%A4)
 - [Thread 설정 값 변경](https://github.com/woowacourse-teams/2022-review-duck/wiki/Thread-%EC%84%A4%EC%A0%95-%EA%B0%92-%EB%B3%80%EA%B2%BD)
 - [스프링 캐시](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EC%8A%A4%ED%94%84%EB%A7%81-%EC%BA%90%EC%8B%9C)
-- [Database Replication](https://github.com/woowacourse-teams/2022-review-duck/wiki/DB-Replication)
 ---
 
 ## 프론트엔드
