@@ -27,14 +27,14 @@ sudo apt install mysql-server // mysql 설치
 sudo timedatectl set-timezone Asia/Seoul // 서버 시간 변경 
 ```
 
-## 메인 SQL 서버 세팅 
+### 메인 SQL 서버 세팅 
 ```
 CREAT USER {backup_user}@'{ip}' identified by '{password}';
 GRANT ALL PRIVILEGES ON {database_name}.{table_name} to '{backup_user}'@'{ip}'; 
 FLUSH PRIVILEGES;
 ```
 
-## 백업 DB 설정
+### 백업 DB 설정
 **메인 서버로의 접근 확인**
 ```
 mysql -h {main_server_ip} -u {backup_user} -p
@@ -70,6 +70,7 @@ sudo chmod +x db_backup.sh
 ```
 
 **스케줄링을 위한 crontab 설정 파일 수정**
+0분 0시(자정)마다 해당 스크립트를 실행하는 코드 
 ```
 sudo crontab -e
 0 0 * * * sudo /home/ubuntu/db_backup/db_backup.sh > /dev/null 2>&1
