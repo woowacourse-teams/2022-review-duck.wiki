@@ -1,3 +1,9 @@
+## 목적
+### 가용성
+WAS는 영속화된 데이터의 조회, 수정을 위해 DB를 통해 Disk에 저장된 데이터를 필요로 한다. Memory 상에서 일어나는 Applicaiton 로직에 비해 Disk I/O 작업과 TCP/IP Network 통신을 필요로 하는 DB 접근은 매우 느리다. 따라서 WAS의 성능은 DB와의 Transaction 속도에 의해 결정되는 경우가 많다. 따라서 DB의 성능을 올리면 전체 Backend 서버의 성능을 올릴 수 있다. 이를 위해 DB System의 구조를 다중화하여 요청을 분산하고, Master와 Slaver를 나누어 조회와 수정을 나누어 요청을 분산하면 높은 가용성을 제공하는 서버를 구성할 수 있다. 
+ 
+### 신뢰성
+하나의 DB 서버만 존재하는 경우 DB 서버에 장애가 발생하면 전체 시스템에 장애가 나는 SPOF 문제가 발생한다. DB Replicatoin을 통해 DB를 다중화하여 한 DB에 장애가 발생해도 다른 DB에서 요청을 이어서 처리할 수 있게 한다면 보다 신뢰성있는 서버를 구성할 수 있다. 
 
 ## 데이터 동기화 방식
 ![Untitled (2)](https://user-images.githubusercontent.com/83529599/198512346-ce285e90-b9f2-46bf-8bc6-d0f970ce34b2.png)
