@@ -12,10 +12,10 @@
 
 ### 데이터베이스
 - [flyway를 이용한 DB 형상관리](https://github.com/woowacourse-teams/2022-review-duck/wiki/DB-%ED%98%95%EC%83%81%EA%B4%80%EB%A6%AC)
-- [Database Replication(Application)](https://github.com/woowacourse-teams/2022-review-duck/wiki/Replication)
-- [Database Replication(DBMS)](https://github.com/woowacourse-teams/2022-review-duck/wiki/DB-Replication)
+- [Database Replication(Application)](https://github.com/woowacourse-teams/2022-review-duck/wiki/Database-Replicaion(Applicaion))
+- [Database Replication(DBMS)](https://github.com/woowacourse-teams/2022-review-duck/wiki/Database-Replication(DBMS))
 - [검색속도 향상을 위한 MySQL fulltext index와 match ~ against](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EA%B2%80%EC%83%89%EC%86%8D%EB%8F%84-%ED%96%A5%EC%83%81%EC%9D%84-%EC%9C%84%ED%95%9C-MySQL-fulltext-index%EC%99%80-match-~-against)
-- [DB 백업](https://github.com/woowacourse-teams/2022-review-duck/wiki/Database-%EB%B0%B1%EC%97%85)
+- [DB 백업](https://github.com/woowacourse-teams/2022-review-duck/wiki/Database-Backup)
 
 ### 인프라
 - [CI CD](https://github.com/woowacourse-teams/2022-review-duck/wiki/CI-CD)
