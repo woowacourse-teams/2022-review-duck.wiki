@@ -30,7 +30,7 @@
 - [Database 인덱스](https://github.com/woowacourse-teams/2022-review-duck/wiki/Database-%EC%9D%B8%EB%8D%B1%EC%8A%A4)
 - [Thread 설정 값 변경](https://github.com/woowacourse-teams/2022-review-duck/wiki/Thread-%EC%84%A4%EC%A0%95-%EA%B0%92-%EB%B3%80%EA%B2%BD)
 - [스프링 캐시](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EC%8A%A4%ED%94%84%EB%A7%81-%EC%BA%90%EC%8B%9C)
-
+- [Database Replication](https://github.com/woowacourse-teams/2022-review-duck/wiki/DB-Replication)
 ---
 
 ## 프론트엔드
