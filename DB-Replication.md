@@ -5,6 +5,9 @@ WAS는 영속화된 데이터의 조회, 수정을 위해 DB를 통해 Disk에 �
 ### 신뢰성
 하나의 DB 서버만 존재하는 경우 DB 서버에 장애가 발생하면 전체 시스템에 장애가 나는 SPOF 문제가 발생한다. DB Replicatoin을 통해 DB를 다중화하여 한 DB에 장애가 발생해도 다른 DB에서 요청을 이어서 처리할 수 있게 한다면 보다 신뢰성있는 서버를 구성할 수 있다. 
 
+## 구성
+일반적으로 데이터를 조작(Command)하는 요청을 수행하는 Master DB와 조회(Query) 요청을 수행하는 Slave(Replica) DB를 두어 요청을 분산하여 처리한다. 현재 프로젝트의 규모에서 하나의 Master와 Replica를 두어 구성할 경우 충분한 가용성과 신뢰성을 얻을 수 있을 것으로 판단한다. 그러나 Replica가 1개인 현재 상황에서 모든 조작을 Master, 모든 조회를 Replica로 나눌 경우 Master DB의 경우 현저히 적은 요청을 처리하게 되어 자원이 낭비되며, Replica에 과도한 요청이 주어진다. 따라서 Master와 Replica에 조회 요청을 분산하고 조작 요청을 Master로만 보내는 구성을 하였다.
+
 ## 데이터 동기화 방식
 ![Untitled (2)](https://user-images.githubusercontent.com/83529599/198512346-ce285e90-b9f2-46bf-8bc6-d0f970ce34b2.png)
 
