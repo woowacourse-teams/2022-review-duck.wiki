@@ -77,6 +77,8 @@ sudo crontab -e
 
 ## 참고
 [세상에서 제일 쉬운 MySQL 백업](https://velog.io/write?id=cb389974-14c9-46f5-8e71-d4d981d42ad5)
+
 [team 땡쿠 라라](https://pale-meat-cd3.notion.site/MySQL-feat-crontab-mysqldump-f1b65eb0cacb404384f30e13c79beda7)
+
 [[MySQL][Backup n Recovery]  백업 종류와 전략](https://myinfrabox.tistory.com/17)
 
