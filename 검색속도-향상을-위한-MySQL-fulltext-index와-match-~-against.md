@@ -7,7 +7,7 @@
 ### 성능 측정 결과 
 - RPS : 16 
 
-   <img src ="https://user-images.githubusercontent.com/54093525/198542123-48e4af11-7f6b-4939-8968-8a3a14ac3f54.png" width=400px / >
+   <img src = "https://user-images.githubusercontent.com/54093525/198542123-48e4af11-7f6b-4939-8968-8a3a14ac3f54.png" width=400px />
 
 - 대체로 많은 부하가 DB 처리로 인해 발생됨을 확인할 수 있다.
 
