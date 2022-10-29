@@ -6,6 +6,7 @@
 
 ### 성능 측정 결과 
 - RPS : 16 
+- Response Time : 14 (s)
 
    <img src = "https://user-images.githubusercontent.com/54093525/198542123-48e4af11-7f6b-4939-8968-8a3a14ac3f54.png" width=400px />
 
@@ -52,7 +53,9 @@
 
 ### 성능 측정 결과
 - RPS : 230
+- Response Time : 1.7 (s)
 
    <img src = "https://user-images.githubusercontent.com/54093525/198542350-d51c638d-5030-4690-8508-f47eec903c3c.png" width=400px />
 
 - RPS가 약 14배 증가했음을 확인할 수 있다.
+- Response Time이 약 8배 감소했음을 확인할 수 있다.
