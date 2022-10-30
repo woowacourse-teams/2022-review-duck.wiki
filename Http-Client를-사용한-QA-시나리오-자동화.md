@@ -1,4 +1,5 @@
 보안상 문제 발생 여지가 있어서 팀 private repository로 관리하도록 하겠습니다!
+[연관 이슈](https://github.com/woowacourse-teams/2022-review-duck/issues/304)
 
 # APITestScript
 
