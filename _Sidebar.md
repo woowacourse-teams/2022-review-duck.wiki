@@ -21,6 +21,7 @@
 - [모니터링 중 예외가 발생했을 때 Slack 알람 받기](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EC%A4%91-%EC%98%88%EC%99%B8%EA%B0%80-%EB%B0%9C%EC%83%9D%ED%96%88%EC%9D%84-%EB%95%8C-Slack-%EC%95%8C%EB%9E%8C-%EB%B0%9B%EA%B8%B0)
 - [무중단배포](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC)
 - [방화벽 설정하기](https://github.com/woowacourse-teams/2022-review-duck/wiki/%EB%B0%A9%ED%99%94%EB%B2%BD-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
+- [Http Client를 사용한 QA 시나리오 자동화](https://github.com/woowacourse-teams/2022-review-duck/wiki/Http-Client%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%9C-QA-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4-%EC%9E%90%EB%8F%99%ED%99%94)
 - [SonarQube & JaCoCo](https://github.com/woowacourse-teams/2022-review-duck/wiki/SonarQube-&-JaCoCo)
 
 ## 성능 개선
