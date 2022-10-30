@@ -119,6 +119,9 @@ HTTP Client로 위와 같이 테스트를 작성할 수 있습니다. 하지만 
 
 # 참고
 [HTTP Client](https://www.jetbrains.com/help/idea/http-client-in-product-code-editor.html)
+
 [Exploring the HTTP request syntax](https://www.jetbrains.com/help/idea/exploring-http-syntax.html)
+
 [IntelliJ의 .http를 사용해 Postman 대체하기](https://jojoldu.tistory.com/266)
+
 [IntelliJ의 Http Client 사용하기](http://blog.eomdev.com/intellij/2019/01/21/Intellij_http_client.html)
